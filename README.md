@@ -1,11 +1,12 @@
-- 👋 Hi, I’m @Arnav
-- 
-- 👀 I’m interested in ... Software Development, Mathematics, Quantum Physics, and Machine Learning
-- 🌱 I’m currently learning ... Artificial Inteligence and Data Science in my degree program
-- 💞️ I’m looking to collaborate on ... projects related to general development, deep learning, computer vision, etc.
-- 📫 How to reach me ... my email is ... 2110080023@klh.edu.in
+Hello! I’m Arnav
+ 
+I’m interested in projects involving Computer Vision, Machine Learning, and Robotics
 
-<!---
-Quokka124/Quokka124 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I’m currently studying CS at The University of Michigan, taking the following coursework:
+- EECS 460: Control Systems
+- EECS 542: Advanced Computer Vision
+- CSE 572 : Randomness and Computation
+
+I’m looking to collaborate on projects related to Deep Learning, Computer Vision, and Robotics.
+
+You can reach out to me at darnav@umich.edu
