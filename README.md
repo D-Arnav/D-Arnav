@@ -1,12 +1,3 @@
-Hello! I’m Arnav
- 
-I’m interested in projects involving Computer Vision, Machine Learning, and Robotics
+Hi, I'm Arnav. I'm interested in building perception systems for robots. My background spans award-winning competition robots, computer vision research, and real-world ML systems. I'm currently a Master's student at the University of Michigan, deepening my expertise in robotics and perception. I'm also a member of the Autonomous Robotic Vehicle Team (UMARV), where I work on improving our robot's perception capabilities for the IGVC Self-Drive competition.
 
-I’m currently studying M.S. CSE at The University of Michigan, taking the following coursework:
-- EECS 460: Control Systems
-- EECS 542: Advanced Computer Vision
-- CSE 572 : Randomness and Computation
-
-I’m looking to collaborate on projects related to Deep Learning, Computer Vision, and Robotics.
-
-You can reach out to me at darnav@umich.edu
+You can reach out to me by email at darnav@umich.edu
