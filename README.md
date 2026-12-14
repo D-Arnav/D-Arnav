@@ -1,15 +1,38 @@
-# Arnav Devalapally
+## Hi, I'm Arnav, a Master's student working in robot perception and machine learning.
 
-**Robotics perception · 3D mapping · Sensor fusion**
+### 😄 About Me
 
-I build systems that turn camera, LiDAR, and vehicle data into maps robots can use. At Parsons, I mapped signs and pavement damage across 200+ miles of roadway. At Michigan, I built and field-tested a ROS 2 sensor payload for Boston Dynamics Spot.
+I am currently pursuing a Master’s in CS at **University of Michigan**. My focus is on robot perception, 3D reconstruction, 3D mapping, and machine learning.
+- 🔭 Current work: Topology-aware mapping and digital twinning of piping networks from laser scans @ [RobEx](https://github.com/UMich-RobotExploration)
+- 🧭 Research: Geometric perception, topological mapping, structured / prior-guided 3D scene reconstruction, scene understanding
+- 🛠️ Tech stack:
+  ![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python)
+  ![C++](https://img.shields.io/badge/-C++-333333?style=flat&logo=c%2B%2B&logoColor=00599C)
+  ![ROS2](https://img.shields.io/badge/-ROS2-333333?style=flat&logo=ros2)
+  ![PyTorch](https://img.shields.io/badge/PyTorch-333333?style=flat-square&logo=pytorch&logoColor=white)
+  ![Ubuntu](https://img.shields.io/badge/-Ubuntu-333333?style=flat&logo=ubuntu)
+  ![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
+- 🤖 Robotics: LiDAR, camera, IMU, GNSS, ground robot perception, mapping, and localization
 
-### Selected work
+### ⭐️ Highlights
+<table>
+<tbody>
+<tr><th>Project</th><th>Focus</th><th>Stars</th><th>Forks</th></tr>
+<tr>
+  <td><a href="https://github.com/D-Arnav/SCADA" target="_blank"><b>SCADA</b></a></td>
+  <td>First-author CVPR 2026 paper on unlearning classes during domain adaptation.</td>
+  <td><a href="https://github.com/D-Arnav/SCADA/" target="_blank"><img alt="Stars" src="https://img.shields.io/github/stars/D-Arnav/SCADA?style=flat"/></a></td>
+  <td><a href="https://github.com/D-Arnav/SCADA/" target="_blank"><img alt="Forks" src="https://img.shields.io/github/forks/D-Arnav/SCADA?style=flat"/></a></td>
+</tr>
+<tr>
+  <td><a href="https://github.com/D-Arnav/DreamTale-AV" target="_blank"><b>DreamTale-AV</b></a></td>
+  <td>Prototype for generating synthetic examples of rare driving scenarios.</td>
+  <td><a href="https://github.com/D-Arnav/DreamTale-AV/" target="_blank"><img alt="Stars" src="https://img.shields.io/github/stars/D-Arnav/DreamTale-AV?style=flat"/></a></td>
+  <td><a href="https://github.com/D-Arnav/DreamTale-AV/" target="_blank"><img alt="Forks" src="https://img.shields.io/github/forks/D-Arnav/DreamTale-AV?style=flat"/></a></td>
+</tr>
+</tbody>
+</table>
 
-**[DreamTale-AV](https://github.com/D-Arnav/DreamTale-AV)** · A prototype for generating synthetic examples of rare driving scenarios.
+> I'm actively looking for full-time roles in Autonomous Vehicles, Field Robotics, or Warehouse Robotics starting January 2027. Email me with any leads!
 
-**[3D Pipe Segmentation](https://github.com/D-Arnav/3D-Pipe-Segmentation)** · Uses camera masks to isolate pipe points and fit cylinders in industrial point clouds.
-
-**[SCADA](https://github.com/D-Arnav/SCADA)** · First-author CVPR 2026 research on unlearning classes during domain adaptation.
-
-[LinkedIn](https://www.linkedin.com/in/darnav/)
+[darnav@umich.edu](mailto:darnav@umich.edu) | [LinkedIn](https://www.linkedin.com/in/darnav/)
