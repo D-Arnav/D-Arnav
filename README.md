@@ -6,7 +6,7 @@ I build systems that turn camera, LiDAR, and vehicle data into maps robots can u
 
 ### Selected work
 
-**[DreamTale-AV](https://github.com/D-Arnav/DreamTale-AV)** · A prototype for generating synthetic examples of rare driving scenarios. [Watch the demo](https://lnkd.in/gUa6WGbH).
+**[DreamTale-AV](https://github.com/D-Arnav/DreamTale-AV)** · A prototype for generating synthetic examples of rare driving scenarios.
 
 **[3D Pipe Segmentation](https://github.com/D-Arnav/3D-Pipe-Segmentation)** · Uses camera masks to isolate pipe points and fit cylinders in industrial point clouds.
 
