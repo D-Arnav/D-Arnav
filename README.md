@@ -1,4 +1,4 @@
-## Hi, I'm Arnav, a Master's student working in robot perception and machine learning.
+## Hi, I'm Arnav
 
 ### 😄 About Me
 
