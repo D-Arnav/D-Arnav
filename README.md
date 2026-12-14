@@ -33,6 +33,7 @@ I am currently pursuing a Master’s in CS at **University of Michigan**. My foc
 </tbody>
 </table>
 
-> I'm actively looking for full-time roles in Autonomous Vehicles, Field Robotics, or Warehouse Robotics starting January 2027. Email me with any leads!
+
+I'm looking for full-time roles in **Robotics SWE**, or **Perception Engineering** in AVs, Field, or Warehouse Robotics starting January 2027. Email me with any leads!
 
 [darnav@umich.edu](mailto:darnav@umich.edu) | [LinkedIn](https://www.linkedin.com/in/darnav/)
